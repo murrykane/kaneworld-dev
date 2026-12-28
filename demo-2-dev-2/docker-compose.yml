@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/timothystewart6/doco-cd-demo:v1.1.0
+    image: ghcr.io/timothystewart6/doco-cd-demo:${APPVERSION:-v1.1.0}
     restart: unless-stopped
     ports:
       - "8080:8080"
@@ -11,6 +11,7 @@ services:
       DOCKHAND_WEBHOOK_SECRET: ${DOCKHAND_WEBHOOK_SECRET:-missing}
       PASSWORD: ${PASSWORD:-missing}
       USERNAME: ${USERNAME:-missing}
+      APPVERSION: ${APPVERSION:-v1.1.0}
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2)"]
       interval: 10s
