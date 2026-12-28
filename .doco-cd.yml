@@ -1,6 +1,7 @@
 name: gitops-stargate
-working_dir:
-  - doco-cd-dev-1
-  - demo-1-dev-1
+working_dir: /
+compose_files:
+  - docker-compose.yml
+  - docker-compose.override.yml
 remove_orphans: false
 prune_images: false
