@@ -29,5 +29,8 @@ remove_orphans: false
 prune_images: false
 external_secrets_paths:
   - path: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1
-    prefix: checkmk-prod-1
     recursive: true
+# not needed below since the above gets all and only put in the environment section for the compose to set them...
+# external_secrets:
+#   CMK_SITE_ID: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1/CMK_SITE_ID
+#   DOCKHAND_WEBHOOK_SECRET: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1/DOCKHAND_WEBHOOK_SECRET
