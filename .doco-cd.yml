@@ -28,7 +28,7 @@ compose_files:
 remove_orphans: false
 prune_images: false
 external_secrets_paths:
-  - path: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1
+  - path: 655bb498-3df9-4411-9528-49b017b8db88:dev:/demo-2-dev-2
     recursive: true
 # not needed below since the above gets all and only put in the environment section for the compose to set them...
 # external_secrets:
