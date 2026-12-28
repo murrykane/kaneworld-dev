@@ -1,9 +1,9 @@
-name: actual-dev-1
-working_dir: actual-dev-1
-compose_files:
-  - docker-compose.yml
-remove_orphans: false
-prune_images: false
+# name: actual-dev-1    #not needed anymore
+# working_dir: actual-dev-1
+# compose_files:
+#   - docker-compose.yml
+# remove_orphans: false
+# prune_images: false
 ---
 name: demo-1-dev-1
 working_dir: demo-1-dev-1
@@ -11,10 +11,12 @@ compose_files:
   - docker-compose.yml
 remove_orphans: false
 prune_images: false
----
-name: doco-cd-dev-1
-working_dir: doco-cd-dev-1
-compose_files:
-  - docker-compose.yml
-remove_orphans: false
-prune_images: false
+
+# No need to update itself
+# ---
+# name: doco-cd-dev-1
+# working_dir: doco-cd-dev-1
+# compose_files:
+#   - docker-compose.yml
+# remove_orphans: false
+# prune_images: false
