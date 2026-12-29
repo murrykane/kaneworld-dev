@@ -5,7 +5,7 @@
 # remove_orphans: false
 # prune_images: false
 ---
-name: demo-1-dev-1
+name: demo-dev-1
 working_dir: demo-1-dev-1
 compose_files:
   - docker-compose.yml
@@ -20,7 +20,7 @@ compose_files:
 remove_orphans: false
 prune_images: false
 ---
-name: demo-2-dev-2
+name: demo-dev-2
 working_dir: demo-2-dev-2
 context: docker-dev
 compose_files:
