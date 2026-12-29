@@ -12,13 +12,13 @@ compose_files:
 remove_orphans: false
 prune_images: false
 # No need to update itself
-# ---
-# name: doco-cd-dev-1
-# working_dir: doco-cd-dev-1
-# compose_files:
-#   - docker-compose.yml
-# remove_orphans: false
-# prune_images: false
+---
+name: doco-cd-dev-1
+working_dir: doco-cd-dev-1
+compose_files:
+  - docker-compose.yml
+remove_orphans: false
+prune_images: false
 ---
 name: demo-2-dev-2
 working_dir: demo-2-dev-2
@@ -34,3 +34,4 @@ external_secrets_paths:
 # external_secrets:
 #   CMK_SITE_ID: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1/CMK_SITE_ID
 #   DOCKHAND_WEBHOOK_SECRET: 655bb498-3df9-4411-9528-49b017b8db88:prod:/checkmk-prod-1/DOCKHAND_WEBHOOK_SECRET
+
