@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/timothystewart6/doco-cd-demo:${APPVERSION}
+    image: ghcr.io/timothystewart6/doco-cd-demo:${APPVERSION:-v1.0.0}
     container_name: demo-dev-2
     restart: unless-stopped
     ports:
