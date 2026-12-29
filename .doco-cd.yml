@@ -1,17 +1,13 @@
-# name: actual-dev-1    #not needed anymore
-# working_dir: actual-dev-1
-# compose_files:
-#   - docker-compose.yml
-# remove_orphans: false
-# prune_images: false
 ---
 name: demo-dev-1
-working_dir: demo-1-dev-1
+working_dir: demo-dev-1
 compose_files:
   - docker-compose.yml
 remove_orphans: false
 prune_images: false
-# No need to update itself
+external_secrets_paths:
+  - path: 655bb498-3df9-4411-9528-49b017b8db88:dev:/demo-dev-1
+    recursive: true
 ---
 name: doco-cd-dev-1
 working_dir: doco-cd-dev-1
@@ -19,16 +15,19 @@ compose_files:
   - docker-compose.yml
 remove_orphans: false
 prune_images: false
+external_secrets_paths:
+  - path: 655bb498-3df9-4411-9528-49b017b8db88:dev:/doco-cd-dev-1
+    recursive: true
 ---
 name: demo-dev-2
-working_dir: demo-2-dev-2
+working_dir: demo-dev-2
 context: docker-dev
 compose_files:
   - docker-compose.yml
 remove_orphans: false
 prune_images: false
 external_secrets_paths:
-  - path: 655bb498-3df9-4411-9528-49b017b8db88:dev:/demo-2-dev-2
+  - path: 655bb498-3df9-4411-9528-49b017b8db88:dev:/demo-dev-2
     recursive: true
 # not needed below since the above gets all and only put in the environment section for the compose to set them...
 # external_secrets:
